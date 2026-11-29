@@ -86,7 +86,7 @@ Python ML Project/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_LINK
+git clone https://github.com/ShizaFatima13/Spam-SMS-Detection-System
 ```
 
 ### 2. Open the Project Folder
